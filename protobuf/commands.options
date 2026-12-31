@@ -1,0 +1,6 @@
+# Nanopb-only options; place next to commands.proto.
+# Generate a statically allocated byte buffer instead of a callback.
+WlanGetMacResponse.mac_address max_size:6
+
+# Two-character regulatory domain plus terminating NUL.
+WlanStaRoleUpRequest.regulatory_domain max_size:3

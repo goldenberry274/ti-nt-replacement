@@ -1,0 +1,63 @@
+syntax = "proto3";
+
+// CLI role IDs for wlan_get_mac -i <RoleType>.
+// Values match the command's documented CLI role IDs.
+enum WlanRole {
+    WLAN_ROLE_STA = 0;
+    WLAN_ROLE_AP = 2;
+    WLAN_ROLE_DEVICE = 3;
+}
+
+enum StatusCode {
+    STATUS_UNSPECIFIED = 0;
+    STATUS_OK = 1;
+    STATUS_INVALID_ARGUMENT = 2;
+    STATUS_UNSUPPORTED_COMMAND = 3;
+    STATUS_INTERNAL_ERROR = 4;
+}
+
+message WlanGetMacRequest {
+    // Omitted role defaults to STA (0).
+    WlanRole role = 1;
+}
+
+message WlanGetMacResponse {
+    // Six raw bytes, not a colon-separated string.
+    // The application must validate that the length is exactly 6.
+    bytes mac_address = 1;
+}
+
+// wlan_sta_role_up -r <regulatory domain>
+message WlanStaRoleUpRequest {
+    // Allowed CLI values: "US", "JP", "EU", "00", "CS".
+    // Empty string means use the documented default "00".
+    // Validate the domain and local regulatory requirements in firmware.
+    string regulatory_domain = 1;
+}
+
+// No result data documented by the supplied command help.
+// Use Response.status and Response.ti_error to report the outcome.
+message WlanStaRoleUpResponse {}
+
+message Request {
+    uint32 request_id = 1;
+
+    oneof command {
+        WlanGetMacRequest wlan_get_mac = 10;
+        WlanStaRoleUpRequest wlan_sta_role_up = 11;
+        // Add other command messages with unique field numbers.
+    }
+}
+
+message Response {
+    uint32 request_id = 1;
+    StatusCode status = 2;
+    // Original TI SDK error code, if available.
+    sint32 ti_error = 3;
+
+    oneof result {
+        WlanGetMacResponse wlan_get_mac = 10;
+        WlanStaRoleUpResponse wlan_sta_role_up = 11;
+        // Add other typed response messages here.
+    }
+}
