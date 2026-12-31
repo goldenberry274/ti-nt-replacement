@@ -1445,6 +1445,12 @@ void *network_terminal_entry(void *args)
      * Calling UART handling method which serves as the application main loop.
      * Note that this function doesn't return.
      */
+    RetVal= cmdWlanStartCallback("");
+    if(RetVal != 0)
+    {
+        UART_PRINT("ERROR: Failed to start WLAN.\n");
+        return(NULL);
+    }
     RetVal = cmd_prompt(NULL);
 #ifdef CC33XX
 #ifdef TERMINAL_TAB_COMPLETION
