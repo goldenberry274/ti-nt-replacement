@@ -1,0 +1,21 @@
+{
+    "programming_debug_and_ota_signed_components": {
+        "tbl_container_programming": null,
+        "programming_instructions": "C:/Users/Eitan/workspace_ccstheia/network_terminal_LP_EM_CC35X1_freertos_ticlang/Debug/toolbox/programming_instructions_image.sign.bin",
+        "actions_req_paths": {
+            "programming": "C:\\Users\\Eitan\\workspace_ccstheia\\network_terminal_LP_EM_CC35X1_freertos_ticlang\\Debug\\toolbox\\programming_action_request.sign.bin",
+            "debug": "C:\\Users\\Eitan\\workspace_ccstheia\\network_terminal_LP_EM_CC35X1_freertos_ticlang\\Debug\\toolbox\\debug_action_request.sign.bin",
+            "query": "C:\\Users\\Eitan\\workspace_ccstheia\\network_terminal_LP_EM_CC35X1_freertos_ticlang\\Debug\\toolbox\\query_action_request.sign.bin"
+        },
+        "primary_vendor_image": "C:/Users/Eitan/workspace_ccstheia/network_terminal_LP_EM_CC35X1_freertos_ticlang/Debug/toolbox/primary_vendor_image.sign.bin",
+        "secondary_vendor_image": "",
+        "boot_sector": "C:/Users/Eitan/workspace_ccstheia/network_terminal_LP_EM_CC35X1_freertos_ticlang/Debug/toolbox/boot_sector_image.bin",
+        "primary_tbl": "C:/Users/Eitan/workspace_ccstheia/network_terminal_LP_EM_CC35X1_freertos_ticlang/Debug/toolbox/primary_tbl_image.bin",
+        "secondary_tbl": "",
+        "primary_ti_wsoc": "C:/Users/Eitan/workspace_ccstheia/network_terminal_LP_EM_CC35X1_freertos_ticlang/Debug/toolbox/primary_ti_wireless_fw_image.bin",
+        "secondary_ti_wsoc": "",
+        "primary_vendor_sbl": "",
+        "secondary_vendor_sbl": "",
+        "protected_storage": ""
+    }
+}

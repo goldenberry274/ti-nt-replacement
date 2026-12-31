@@ -1,0 +1,12 @@
+minimal_ti_config=false
+nvs_size=1020
+key_storage_size=40
+vendor_specific_size=0
+vendor_total_slot1_size=2688
+vendor_app_slot1_size=2688
+vendor_bl3_slot1_size=0
+flash_type=IS25WJ064F
+expected_flash_size_mb=8
+serial_number=auto
+device_id=CC3551E
+device_variant=Default
