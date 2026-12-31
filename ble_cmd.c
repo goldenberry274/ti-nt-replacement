@@ -44,6 +44,12 @@
 #include "nimble_host.h"
 #include "wlan_cmd.h"
 
+#include "pb_encode.h"
+#include "pb_decode.h"
+#include "commands.pb.h"
+#include "pb.h"
+
+
 /******************************************************************************
                       Callback Functions
 ******************************************************************************/

@@ -213,7 +213,6 @@ GEN_FILES__QUOTED += \
 "syscfg\ti_flash_map_config.c" 
 
 C_SRCS__QUOTED += \
-"../ble_cmd.c" \
 "../calibrator.c" \
 "../cmd_parser.c" \
 "../crc.c" \

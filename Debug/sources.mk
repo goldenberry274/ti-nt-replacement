@@ -120,4 +120,6 @@ GEN_OPTS__QUOTED :=
 SUBDIRS := \
 . \
 adaptation \
+nanopb \
+protobuf \
 
