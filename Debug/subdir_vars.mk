@@ -34,6 +34,7 @@ C_SRCS += \
 ./syscfg/ti_flash_map_config.c \
 ../nimble_host.c \
 ../nvocmp_cc35xx.c \
+../protobuf_test.c \
 ../sntp_task.c \
 ../sntp_wrapper.c \
 ../str.c \
@@ -74,6 +75,7 @@ C_DEPS += \
 ./syscfg/ti_flash_map_config.d \
 ./nimble_host.d \
 ./nvocmp_cc35xx.d \
+./protobuf_test.d \
 ./sntp_task.d \
 ./sntp_wrapper.d \
 ./str.d \
@@ -107,6 +109,7 @@ OBJS += \
 ./syscfg/ti_flash_map_config.o \
 ./nimble_host.o \
 ./nvocmp_cc35xx.o \
+./protobuf_test.o \
 ./sntp_task.o \
 ./sntp_wrapper.o \
 ./str.o \
@@ -154,6 +157,7 @@ OBJS__QUOTED += \
 "syscfg\ti_flash_map_config.o" \
 "nimble_host.o" \
 "nvocmp_cc35xx.o" \
+"protobuf_test.o" \
 "sntp_task.o" \
 "sntp_wrapper.o" \
 "str.o" \
@@ -198,6 +202,7 @@ C_DEPS__QUOTED += \
 "syscfg\ti_flash_map_config.d" \
 "nimble_host.d" \
 "nvocmp_cc35xx.d" \
+"protobuf_test.d" \
 "sntp_task.d" \
 "sntp_wrapper.d" \
 "str.d" \
@@ -234,6 +239,7 @@ C_SRCS__QUOTED += \
 "./syscfg/ti_flash_map_config.c" \
 "../nimble_host.c" \
 "../nvocmp_cc35xx.c" \
+"../protobuf_test.c" \
 "../sntp_task.c" \
 "../sntp_wrapper.c" \
 "../str.c" \

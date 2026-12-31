@@ -20,6 +20,7 @@
 "./syscfg/ti_flash_map_config.o"
 "./nimble_host.o"
 "./nvocmp_cc35xx.o"
+"./protobuf_test.o"
 "./sntp_task.o"
 "./sntp_wrapper.o"
 "./str.o"

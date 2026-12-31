@@ -115,7 +115,7 @@ int32_t cmdGetDateTime(void *arg);
 int32_t printGetDateTimeUsage(void *arg);
 
 extern uint32_t ActiveNetIfBitMap;
-
+extern void test_protobuf(void);
 /****************************************************************************
                       GLOBAL VARIABLES
 ****************************************************************************/
@@ -1445,12 +1445,22 @@ void *network_terminal_entry(void *args)
      * Calling UART handling method which serves as the application main loop.
      * Note that this function doesn't return.
      */
-    RetVal= cmdWlanStartCallback("");
-    if(RetVal != 0)
+    RetVal = cmdWlanStartCallback("");
+
+    if (RetVal != 0)
     {
         UART_PRINT("ERROR: Failed to start WLAN.\n");
-        return(NULL);
+        return NULL;
     }
+
+    /* Test Protobuf decoding */
+    UART_PRINT("\r\n--- Protobuf Test ---\r\n");
+
+    test_protobuf();
+
+    UART_PRINT("\r\n--- End Protobuf Test ---\r\n");
+
+    /* Enter the terminal main loop */
     RetVal = cmd_prompt(NULL);
 #ifdef CC33XX
 #ifdef TERMINAL_TAB_COMPLETION

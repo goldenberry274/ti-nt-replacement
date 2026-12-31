@@ -32,6 +32,7 @@ ORDERED_OBJS += \
 "./syscfg/ti_flash_map_config.o" \
 "./nimble_host.o" \
 "./nvocmp_cc35xx.o" \
+"./protobuf_test.o" \
 "./sntp_task.o" \
 "./sntp_wrapper.o" \
 "./str.o" \
@@ -185,8 +186,8 @@ network_terminal_LP_EM_CC35X1_freertos_ticlang.out: $(OBJS) $(CMD_SRCS) $(GEN_CM
 # Other Targets
 clean:
 	-$(RM) $(GEN_MISC_FILES__QUOTED)$(GEN_FILES__QUOTED)$(EXE_OUTPUTS__QUOTED)
-	-$(RM) "ble_cmd.o" "calibrator.o" "cmd_parser.o" "crc.o" "date_time_service.o" "dhcpserver.o" "lwip_iperf_examples.o" "lwip_iperf_tcp_client.o" "lwip_iperf_tcp_server.o" "lwip_iperf_udp_client.o" "lwip_iperf_udp_server.o" "lwip_ping.o" "main_freertos.o" "network_lwip.o" "network_mbedtls.o" "network_terminal.o" "syscfg\ti_drivers_config.o" "syscfg\ti_freertos_config.o" "syscfg\ti_freertos_portable_config.o" "syscfg\ti_flash_map_config.o" "nimble_host.o" "nvocmp_cc35xx.o" "sntp_task.o" "sntp_wrapper.o" "str.o" "tls_iperf_client.o" "tls_iperf_server.o" "wlan_cmd.o" "adaptation\osi_dpl.o" "adaptation\osi_filesystem.o" "adaptation\syslog.o" "adaptation\uart_term.o" "nanopb\pb_common.o" "nanopb\pb_decode.o" "nanopb\pb_encode.o" "protobuf\commands.pb.o" 
-	-$(RM) "ble_cmd.d" "calibrator.d" "cmd_parser.d" "crc.d" "date_time_service.d" "dhcpserver.d" "lwip_iperf_examples.d" "lwip_iperf_tcp_client.d" "lwip_iperf_tcp_server.d" "lwip_iperf_udp_client.d" "lwip_iperf_udp_server.d" "lwip_ping.d" "main_freertos.d" "network_lwip.d" "network_mbedtls.d" "network_terminal.d" "syscfg\ti_drivers_config.d" "syscfg\ti_freertos_config.d" "syscfg\ti_freertos_portable_config.d" "syscfg\ti_flash_map_config.d" "nimble_host.d" "nvocmp_cc35xx.d" "sntp_task.d" "sntp_wrapper.d" "str.d" "tls_iperf_client.d" "tls_iperf_server.d" "wlan_cmd.d" "adaptation\osi_dpl.d" "adaptation\osi_filesystem.d" "adaptation\syslog.d" "adaptation\uart_term.d" "nanopb\pb_common.d" "nanopb\pb_decode.d" "nanopb\pb_encode.d" "protobuf\commands.pb.d" 
+	-$(RM) "ble_cmd.o" "calibrator.o" "cmd_parser.o" "crc.o" "date_time_service.o" "dhcpserver.o" "lwip_iperf_examples.o" "lwip_iperf_tcp_client.o" "lwip_iperf_tcp_server.o" "lwip_iperf_udp_client.o" "lwip_iperf_udp_server.o" "lwip_ping.o" "main_freertos.o" "network_lwip.o" "network_mbedtls.o" "network_terminal.o" "syscfg\ti_drivers_config.o" "syscfg\ti_freertos_config.o" "syscfg\ti_freertos_portable_config.o" "syscfg\ti_flash_map_config.o" "nimble_host.o" "nvocmp_cc35xx.o" "protobuf_test.o" "sntp_task.o" "sntp_wrapper.o" "str.o" "tls_iperf_client.o" "tls_iperf_server.o" "wlan_cmd.o" "adaptation\osi_dpl.o" "adaptation\osi_filesystem.o" "adaptation\syslog.o" "adaptation\uart_term.o" "nanopb\pb_common.o" "nanopb\pb_decode.o" "nanopb\pb_encode.o" "protobuf\commands.pb.o" 
+	-$(RM) "ble_cmd.d" "calibrator.d" "cmd_parser.d" "crc.d" "date_time_service.d" "dhcpserver.d" "lwip_iperf_examples.d" "lwip_iperf_tcp_client.d" "lwip_iperf_tcp_server.d" "lwip_iperf_udp_client.d" "lwip_iperf_udp_server.d" "lwip_ping.d" "main_freertos.d" "network_lwip.d" "network_mbedtls.d" "network_terminal.d" "syscfg\ti_drivers_config.d" "syscfg\ti_freertos_config.d" "syscfg\ti_freertos_portable_config.d" "syscfg\ti_flash_map_config.d" "nimble_host.d" "nvocmp_cc35xx.d" "protobuf_test.d" "sntp_task.d" "sntp_wrapper.d" "str.d" "tls_iperf_client.d" "tls_iperf_server.d" "wlan_cmd.d" "adaptation\osi_dpl.d" "adaptation\osi_filesystem.d" "adaptation\syslog.d" "adaptation\uart_term.d" "nanopb\pb_common.d" "nanopb\pb_decode.d" "nanopb\pb_encode.d" "protobuf\commands.pb.d" 
 	-$(RMDIR) $(GEN_MISC_DIRS__QUOTED)
 	-@echo ' '
 
